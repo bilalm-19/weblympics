@@ -4,7 +4,6 @@ An immersive webcam-controlled sports game, played against a bot or a friend ove
 
 Built using Claude Code
 
-**Play it online:** [comp4020-final-bilalm004.fly.dev](https://comp4020-final-bilalm004.fly.dev). This is the version deployed from my course account; it doesn't update from this repository.
 
 To launch it from this repository on your own computer, see [Run it yourself](#run-it-yourself).
 
@@ -33,13 +32,13 @@ What made the Wii and Kinect games fun was that they were casual and easy enough
 
 ## Run it yourself
 
-This copy lives on [bilalm-19/weblympics](https://github.com/bilalm-19/weblympics) and runs on Windows or macOS with Node 24 and pnpm. The online version above is the course deployment, so to play this copy, with its offline and wifi modes, you run it on your own computer.
+This copy lives on [bilalm-19/weblympics](https://github.com/bilalm-19/weblympics) and runs on Windows or macOS with Node 24 and pnpm.
 
 | Mode | Command | Who can play | Connection to play | Browser warning |
 |---|---|---|---|---|
 | **Offline** | `pnpm local` | you, on this computer | none | none |
 | **Wifi multiplayer** (opt-in) | `pnpm lan` | devices on your wifi | the same wifi | once per device |
-| **Hosted** | play at [comp4020-final-bilalm004.fly.dev](https://comp4020-final-bilalm004.fly.dev), or deploy it yourself (e.g. Fly, Render) | anyone with the link | internet | none |
+| **Hosted** | Needse to be deployed (e.g. Fly, Render) | anyone with the link | internet | none |
 
 Setting up needs internet once, to download the code and the camera's pose model.
 
